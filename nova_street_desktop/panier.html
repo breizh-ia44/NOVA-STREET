@@ -1,0 +1,355 @@
+<!DOCTYPE html><html class="dark" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>NOVA STREET — TON PANIER (1)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-surface": "#F1F0EC",
+          "on-primary-fixed-variant": "#802a00",
+          "tertiary-fixed-dim": "#c8c6c9",
+          "tertiary-container": "#929094",
+          "surface-bright": "#3a393a",
+          "primary-fixed-dim": "#E75713",
+          "secondary-fixed-dim": "#c8c6c8",
+          "on-tertiary-container": "#29292c",
+          "secondary": "#c8c6c8",
+          "on-tertiary": "#303033",
+          "background": "#0B0B0C",
+          "surface-tint": "#E75713",
+          "on-primary-fixed": "#380d00",
+          "primary-fixed": "#ffdbcf",
+          "surface": "#0B0B0C",
+          "surface-container-low": "#151517",
+          "on-primary": "#0B0B0C",
+          "on-secondary-container": "#BDBAB3",
+          "on-tertiary-fixed-variant": "#47464a",
+          "tertiary": "#c8c6c9",
+          "on-secondary-fixed-variant": "#474649",
+          "on-secondary": "#303032",
+          "error-container": "#93000a",
+          "surface-container-high": "#212124",
+          "inverse-surface": "#F1F0EC",
+          "outline-variant": "#5a4138",
+          "surface-dim": "#0B0B0C",
+          "on-background": "#F1F0EC",
+          "outline": "#a98a7f",
+          "on-secondary-fixed": "#1b1b1d",
+          "secondary-fixed": "#e5e1e4",
+          "inverse-on-surface": "#313031",
+          "on-primary-container": "#0B0B0C",
+          "primary-container": "#E75713",
+          "on-error-container": "#ffdad6",
+          "surface-container-lowest": "#0B0B0C",
+          "inverse-primary": "#a83900",
+          "primary": "#E75713",
+          "surface-variant": "#212124",
+          "on-surface-variant": "#BDBAB3",
+          "on-tertiary-fixed": "#1b1b1e",
+          "surface-container-highest": "#212124",
+          "tertiary-fixed": "#e4e1e5",
+          "error": "#ffb4ab",
+          "on-error": "#690005",
+          "surface-container": "#212124",
+          "secondary-container": "#474649"
+        },
+        "borderRadius": {
+          "DEFAULT": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "full": "0px"
+        },
+        "spacing": {
+          "gutter": "1rem",
+          "margin": "1.5rem",
+          "space-md": "1.5rem",
+          "space-sm": "1rem",
+          "space-xl": "3rem",
+          "space-lg": "2rem",
+          "space-xs": "0.5rem"
+        },
+        "fontFamily": {
+          "display-lg-mobile": [
+            "Archivo"
+          ],
+          "headline-lg": [
+            "Archivo"
+          ],
+          "price-md": [
+            "Archivo"
+          ],
+          "price-lg": [
+            "Archivo"
+          ],
+          "headline-sm": [
+            "Archivo"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Archivo"
+          ],
+          "label-lg": [
+            "Archivo"
+          ],
+          "label-md": [
+            "Archivo"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "display-lg": [
+            "Archivo"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "body-medium": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Archivo"
+          ]
+        },
+        "fontSize": {
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "800"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "42px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "800"
+            }
+          ],
+          "price-md": [
+            "18px",
+            {
+              "lineHeight": "22px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "price-lg": [
+            "24px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "22px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-lg": [
+            "16px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "18px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "800"
+            }
+          ],
+          "label-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-medium": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "800"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+    * {
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+<style>a:focus-visible, button:focus-visible, [role="radio"]:focus-visible, [tabindex]:focus-visible { outline: 2px solid #E75713; outline-offset: 2px; }</style><style>a:focus-visible, button:focus-visible, [role="button"]:focus-visible, [role="radio"]:focus-visible, [tabindex]:focus-visible { outline: 2px solid #E75713; outline-offset: 2px; }</style><style>.skip-link{position:absolute;left:-999px;top:0;z-index:100;background:#E75713;color:#131314;padding:12px 16px;font-weight:700}.skip-link:focus{left:8px;top:8px}*:focus-visible{outline:2px solid #E75713;outline-offset:2px}</style><link rel="stylesheet" href="assets/a11y.css"></head>
+<body class="bg-[#0B0B0C] text-[#F1F0EC] font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-[#E75713] selection:text-[#0B0B0C]" data-nova="panier"><a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-[#E75713] focus:text-white focus:px-4 focus:py-2 focus:font-bold">Aller au contenu principal</a>
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 md:px-6 bg-[#0B0B0C] border-b border-outline-variant h-20"><div class="flex-1 flex items-center justify-start"><a class="inline-flex items-center min-h-[48px]" href="#"><img src="assets/logo.png" alt="NOVA STREET" class="w-auto object-contain h-5 md:h-6"></a></div><nav aria-label="Navigation principale" class="flex items-center justify-center gap-8 md:gap-10"><a class="min-h-[48px] inline-flex items-center font-label-md tracking-wider uppercase hover:text-[#E75713] transition-colors active:scale-95 transition-transform duration-150 text-base md:text-[16px] font-medium text-[#FFFFFF]" href="#">ACCUEIL</a><a class="min-h-[48px] inline-flex items-center font-label-md tracking-wider uppercase hover:text-[#E75713] transition-colors active:scale-95 transition-transform duration-150 text-base md:text-[16px] font-medium text-[#FFFFFF]" href="#">COLLECTION</a><a class="min-h-[48px] inline-flex items-center font-label-md tracking-wider uppercase hover:text-[#E75713] transition-colors active:scale-95 transition-transform duration-150 text-base md:text-[16px] font-medium text-[#FFFFFF]" href="#" onclick="document.getElementById('engagement-modal').classList.remove('hidden'); return false;">ENGAGEMENT</a></nav><div class="flex-1 flex items-center justify-end"><a class="inline-flex items-center gap-2 min-h-[48px] font-label-md text-label-md text-[#E75713] font-bold border-b-2 border-[#E75713] hover:text-[#E75713] transition-colors active:scale-95 transition-transform duration-150" href="#" aria-current="page"><span class="material-symbols-outlined text-[20px]" data-icon="shopping_bag" aria-hidden="true">shopping_bag</span><span>PANIER (<span id="nav-cart-count">1</span>)</span></a></div></header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[1440px] mx-auto pt-24 md:pt-28 pb-space-xl px-4 md:px-6" id="main-content">
+<!-- Page Title -->
+<div class="border-b border-outline-variant pb-space-sm mb-space-lg flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<h1 class="font-headline-lg text-headline-lg uppercase text-[#F1F0EC] tracking-tight">
+        TON PANIER (<span id="page-cart-count">1</span>)
+      </h1>
+<span class="font-label-sm text-label-sm text-[#BDBAB3] uppercase">
+        EXPÉDITION URBAINE — ÉDITION NUIT BÉTON
+      </span>
+</div>
+<!-- 12-Column Grid: 8 Columns Cart List + 4 Columns Sticky Summary -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-start">
+<!-- Left Column: Cart Items (8 columns on desktop) -->
+<section aria-label="Articles dans le panier" class="lg:col-span-8 flex flex-col gap-space-md">
+<!-- Product Card -->
+<div id="cart-items" class="flex flex-col gap-space-md" data-itemcls="bg-[#151517] border border-outline-variant rounded-none p-space-sm md:p-space-md flex flex-col sm:flex-row gap-space-md"></div>
+<!-- Empty Cart State (hidden by default, shown if item is removed) -->
+<div class="hidden bg-[#151517] border border-outline-variant rounded-none p-space-lg text-center flex flex-col items-center gap-4" id="empty-cart-state">
+<span class="material-symbols-outlined text-[36px] text-[#F1F0EC]" data-icon="shopping_bag">shopping_bag</span>
+<p class="font-headline-md text-headline-md uppercase text-[#F1F0EC]">Votre panier est vide</p>
+<p class="font-body-md text-body-md text-[#BDBAB3]">Ajoutez une pièce de la collection pour continuer.</p>
+<button class="min-h-[48px] px-6 border border-outline text-[#F1F0EC] font-label-md text-label-md uppercase hover:border-[#E75713] hover:text-[#E75713] transition-colors rounded-none" id="restore-item-btn" type="button">
+            Restaurer l’article retiré
+          </button>
+</div>
+<!-- Secondary Link: Continue Shopping -->
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 min-h-[48px] px-5 font-label-md text-label-md uppercase hover:border-[#E75713] hover:text-[#E75713] transition-colors active:scale-95 transition-transform duration-150 rounded-none bg-[#F1F0EC] text-[#0B0B0C] font-bold border-b-4 border-[#E75713]" href="catalogue.html">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+<span>CONTINUER MES ACHATS</span>
+</a>
+</div>
+</section>
+<!-- Right Column: Sticky Summary Panel (4 columns on desktop) -->
+<aside aria-label="Résumé de la sélection" class="lg:col-span-4 lg:sticky lg:top-24 bg-[#151517] border border-outline-variant rounded-none p-space-md flex flex-col gap-space-md">
+<div class="border-b border-outline-variant pb-space-sm">
+<h2 class="font-headline-md text-headline-md uppercase text-[#F1F0EC]">
+            RÉSUMÉ
+          </h2>
+</div>
+<!-- Breakdown -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-[#BDBAB3]">Sous-total</span>
+<span class="font-price-md text-price-md text-[#F1F0EC] tabular-nums" id="summary-subtotal" aria-live="polite">109 €</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-[#BDBAB3]">Livraison estimée</span>
+<span class="font-label-md text-label-md text-[#F1F0EC] uppercase">Offerte</span>
+</div>
+<div class="border-t border-outline-variant pt-space-sm mt-2 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm uppercase text-[#F1F0EC]">Total indicatif</span>
+<span class="font-headline-md text-headline-md text-[#F1F0EC] tabular-nums" id="summary-total" aria-live="polite">109 €</span>
+</div>
+</div>
+<!-- Primary CTA -->
+<div class="flex flex-col gap-3 pt-2">
+<button class="w-full min-h-[56px] text-[#0B0B0C] font-label-lg text-label-lg uppercase rounded-none hover:bg-[#E75713] transition-colors active:scale-95 transition-transform duration-150 flex items-center justify-center px-4 bg-[#F1F0EC] font-bold border-b-4 border-[#E75713]" id="validate-prototype-btn" type="button">
+            VALIDER LA SÉLECTION (PROTOTYPE)
+          </button>
+<p class="font-label-sm text-label-sm text-[#BDBAB3] text-center">
+            Prototype UI/UX — Aucun paiement ni commande réelle
+          </p>
+<!-- Prototype Feedback Banner -->
+<div class="hidden border border-[#E75713] bg-[#212124] p-3 text-center" id="prototype-feedback">
+<p class="font-label-sm text-label-sm text-[#F1F0EC]">
+              Sélection enregistrée en mode prototype. Aucune transaction effectuée.
+            </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full px-4 md:px-6 py-4 border-t border-white/10 bg-surface-container-low"><div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between gap-4 items-start"><a class="inline-flex items-center" href="#"><img alt="NOVA STREET" class="h-5 w-auto object-contain" src="assets/logo.png"></a><div class="flex flex-col items-center"><nav aria-label="Navigation pied de page" class="flex flex-wrap items-center justify-center gap-4 md:gap-6 text-xs tracking-wider uppercase text-on-surface-variant"><a class="hover:text-on-surface transition-colors" href="#">Contact</a><span class="inline-block w-1.5 h-1.5 bg-[#E75713]" aria-hidden="true"></span><a class="hover:text-on-surface transition-colors" href="#">Mentions légales</a><span class="inline-block w-1.5 h-1.5 bg-[#E75713]" aria-hidden="true"></span><a class="hover:text-on-surface transition-colors" href="#">Politique de confidentialité</a></nav><div class="text-center text-[11px] mt-2 text-[#A1A1AA]">© 2026 NOVA STREET – Tous droits réservés.</div></div><div class="flex items-center gap-4"><a aria-label="Instagram" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a aria-label="TikTok" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"></path></svg></a><a aria-label="YouTube" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></div></div></footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div aria-labelledby="engagement-modal-title" aria-modal="true" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4" id="engagement-modal" onclick="if(event.target===this)this.classList.add('hidden')" role="dialog"><div class="w-full max-w-lg bg-[#151517] border border-outline-variant p-space-md md:p-space-lg flex flex-col gap-space-md"><div class="flex items-center justify-between border-b border-outline-variant pb-space-sm"><h2 class="font-headline-md text-headline-md uppercase text-[#F1F0EC]" id="engagement-modal-title">NOTRE ENGAGEMENT</h2><button aria-label="Fermer la fenêtre" class="w-10 h-10 flex items-center justify-center text-[#BDBAB3] hover:text-[#E75713] border border-outline-variant transition-colors" onclick="document.getElementById('engagement-modal').classList.add('hidden')" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="flex flex-col gap-4 text-[#BDBAB3] font-body-md text-body-md"><div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#E75713] text-[20px] shrink-0 mt-0.5">verified</span><div><p class="font-label-md text-label-md uppercase text-[#F1F0EC]">Composition détaillée</p><p class="text-sm mt-1">Chaque fiche produit affiche la composition exacte des matières utilisées, sans opacité.</p></div></div><div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#E75713] text-[20px] shrink-0 mt-0.5">shield</span><div><p class="font-label-md text-label-md uppercase text-[#F1F0EC]">Pièces pensées pour durer</p><p class="text-sm mt-1">Des matériaux techniques robustes et des finitions renforcées pour résister à l'usage urbain quotidien.</p></div></div><div class="flex items-start gap-3"><span class="material-symbols-outlined text-[#E75713] text-[20px] shrink-0 mt-0.5">straighten</span><div><p class="font-label-md text-label-md uppercase text-[#F1F0EC]">Coupes structurées S à 4XL</p><p class="text-sm mt-1">Des silhouettes architecturales pensées pour toutes les morphologies, du S au 4XL.</p></div></div></div><div class="pt-2 border-t border-outline-variant flex justify-end"><button class="min-h-[48px] px-6 bg-[#F1F0EC] text-[#0B0B0C] font-label-md text-label-md font-bold uppercase border-b-4 border-[#E75713] hover:bg-[#E75713] transition-colors" onclick="document.getElementById('engagement-modal').classList.add('hidden')" type="button">FERMER</button></div></div></div>
+
+
+
+
+
+
+
+<script src="assets/nova-desktop.js"></script><script src="assets/a11y.js"></script></body></html>

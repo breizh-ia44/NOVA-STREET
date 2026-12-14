@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA STREET</title>
+<script>
+var v=new URLSearchParams(location.search).get('v');
+var mobile=v?v==='mobile':window.matchMedia('(max-width: 1023px)').matches;
+location.replace('nova_street_'+(mobile?'mobile':'desktop')+'/accueil.html');
+</script>
+<style>body{background:#0B0B0C;color:#F1F0EC;font-family:sans-serif;text-align:center;padding:48px 16px}a{color:#F1F0EC;display:block;padding:16px}</style></head>
+<body><noscript><h1>NOVA STREET</h1><a href="nova_street_desktop/accueil.html">Version ordinateur</a><a href="nova_street_mobile/accueil.html">Version mobile</a></noscript></body></html>
