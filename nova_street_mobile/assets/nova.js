@@ -30,7 +30,7 @@
   $$('a').forEach(function (a) {
     if ($('img[alt="NOVA STREET"]', a)) a.setAttribute('href', 'accueil.html');
   });
-  var MENU = { 'new_releases': ['Collection', 'checkroom'], 'checkroom': ['Nos engagements', 'eco'] };
+  var MENU = { 'new_releases': ['Collection', 'checkroom'], 'checkroom': ['Engagement', 'eco'] };
   $$('#navigation-drawer a, #nav-drawer a').forEach(function (a) {
     var ic = $('.material-symbols-outlined', a); if (!ic) return;
     var m = MENU[ic.textContent.trim()]; if (!m) return;

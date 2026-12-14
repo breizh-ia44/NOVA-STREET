@@ -11,3 +11,11 @@ a[href="#main-content"],.skip-link{background:#E75713!important;color:#0B0B0C!im
 article[data-pid]{position:relative;cursor:pointer}
 .leaf{position:absolute;top:8px;right:8px;background:#0B0B0C;color:#F1F0EC;padding:4px;font-size:18px!important}
 body:has(#add-to-cart-btn){padding-bottom:3.5rem}
+#engagement-modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.8);padding:16px}
+#engagement-modal.hidden{display:none}
+.eng-box{background:#151517;color:#BDBAB3;width:100%;max-width:560px;max-height:90vh;overflow:auto;padding:24px}
+.eng-head{display:flex;justify-content:space-between;align-items:center}
+.eng-box h2{color:#F1F0EC;font:800 18px Archivo,sans-serif;text-transform:uppercase}
+.eng-box button{color:#F1F0EC;font-size:22px;min-width:48px;min-height:48px}
+.eng-box section{border-top:1px solid #3A3A3E;padding:16px 0 0;margin-top:16px}
+.eng-box h3{color:#E75713;font:700 14px Archivo,sans-serif;text-transform:uppercase;margin-bottom:6px}
