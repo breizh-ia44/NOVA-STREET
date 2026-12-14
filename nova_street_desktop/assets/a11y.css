@@ -16,3 +16,17 @@ footer>.max-w-\[1440px\]{padding:0!important}
 .backbar{position:sticky;top:5rem;z-index:40;background:#0B0B0C}
 @media(min-width:1024px){body[data-nova=fiche] aside{top:6rem!important}}
 @media(max-width:600px){header{flex-wrap:wrap;height:auto!important;padding:8px 16px!important}header nav{order:3;width:100%;flex-wrap:wrap;gap:16px!important}main{padding-top:9rem!important}.backbar{top:8.5rem}}
+header nav a,header a[href="panier.html"]{font-family:Archivo,sans-serif!important;font-size:14px!important;line-height:20px!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase;text-decoration:none!important;color:#F1F0EC!important;background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;padding:0 2px!important;min-height:48px;display:inline-flex!important;align-items:center;gap:6px;transform:none!important}
+header nav a:hover,header a[href="panier.html"]:hover{color:#E75713!important}
+header nav a[aria-current=page],header nav a[aria-expanded=true],header a[href="panier.html"][aria-current=page]{color:#E75713!important;border-bottom-color:#E75713!important}
+header:has([aria-expanded=true]) a[aria-current=page]{color:#F1F0EC!important;border-bottom-color:transparent!important}
+header a[href="panier.html"]{margin-left:auto}
+@media(min-width:601px){header nav{position:absolute!important;left:50%;transform:translateX(-50%);gap:40px!important}}
+#engagement-modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.8);padding:16px}
+#engagement-modal.hidden{display:none}
+.eng-box{background:#151517;color:#BDBAB3;width:100%;max-width:560px;max-height:90vh;overflow:auto;padding:24px}
+.eng-head{display:flex;justify-content:space-between;align-items:center}
+.eng-box h2{color:#F1F0EC;font:800 18px Archivo,sans-serif;text-transform:uppercase}
+.eng-box button{color:#F1F0EC;font-size:22px;min-width:48px;min-height:48px}
+.eng-box section{border-top:1px solid #3A3A3E;padding:16px 0 0;margin-top:16px}
+.eng-box h3{color:#E75713;font:700 14px Archivo,sans-serif;text-transform:uppercase;margin-bottom:6px}
